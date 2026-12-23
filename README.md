@@ -1,4 +1,6 @@
 # 🌾 Khet-uz-Zaman
+
+![Khet-uz-Zaman, NASA Space Apps Challenge 2026 Global Nominee](khet-uz-zaman-social-preview.png)
 🏆 **Global Nominee, NASA Space Apps Challenge 2026** - At Local Event in University of Management and Technology
 **Crop planning support for farmers in Pakistan, India, Bangladesh and the USA**
 
